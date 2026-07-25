@@ -1,0 +1,14 @@
+{
+  "name": "devops-auto-deploy",
+  "version": "1.0.0",
+  "description": "Automatic deployment project with Docker and GitHub Actions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Fanambinantsoa",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

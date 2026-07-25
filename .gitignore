@@ -1,0 +1,11 @@
+# Node
+node_modules/
+
+# SSL private keys
+nginx/ssl/*.pem
+
+# Environment
+.env
+
+# Logs
+*.log
