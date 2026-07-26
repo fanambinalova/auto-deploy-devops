@@ -96,7 +96,7 @@ auto-deploy-devops/
 ## 1. Cloner le projet
 
 ```bash
-git clone https://github.com/<username>/auto-deploy-devops.git
+git clone https://github.com/fanambinalova/auto-deploy-devops.git
 
 cd auto-deploy-devops
 ```
